@@ -1,0 +1,42 @@
+id,source,ip,reason,action,country,as,events_count,expiration,simulated,alert_id
+3630746,crowdsec,Ip:185.213.175.140,crowdsecurity/ssh-slow-bf,ban,ES,"41608 NextGenWebs, S.L.",23,167h56m45s,false,2469
+3630745,crowdsec,Ip:176.65.148.92,crowdsecurity/http-open-proxy,ban,NL,51396 Pfcloud UG,1,167h50m24s,false,2468
+3630744,crowdsec,Ip:121.229.5.171,crowdsecurity/ssh-slow-bf,ban,CN,4134 Chinanet,14,167h45m32s,false,2467
+3615743,crowdsec,Ip:77.87.40.114,crowdsecurity/ssh-slow-bf,ban,UA,44668 Zubko Volodymyr Viktorovych,21,166h35m12s,false,2465
+3615741,crowdsec,Ip:67.207.84.144,crowdsecurity/ssh-slow-bf,ban,US,14061 DIGITALOCEAN-ASN,21,165h13m58s,false,2463
+3600739,crowdsec,Ip:103.176.78.28,crowdsecurity/ssh-slow-bf,ban,ID,136052 PT Cloud Hosting Indonesia,42,163h35m36s,false,2460
+3600738,crowdsec,Ip:213.222.164.230,crowdsecurity/ssh-slow-bf,ban,HU,21334 One Hungary Ltd.,25,163h29m5s,false,2459
+3600737,crowdsec,Ip:36.50.177.119,crowdsecurity/ssh-slow-bf,ban,VN,151858 INTERDIGI JOINT STOCK COMPANY,34,163h25m4s,false,2458
+3600736,crowdsec,Ip:81.192.46.45,crowdsecurity/ssh-slow-bf,ban,MA,6713 Itissalat Al-MAGHRIB,30,163h21m24s,false,2457
+3600735,crowdsec,Ip:103.154.77.2,crowdsecurity/ssh-slow-bf,ban,ID,140481 PT Tonggak Teknologi Netikom,27,163h18m39s,false,2456
+3600734,crowdsec,Ip:95.231.213.73,crowdsecurity/ssh-slow-bf,ban,IT,3269 TIM,26,163h17m24s,false,2455
+3585732,crowdsec,Ip:112.163.119.199,crowdsecurity/ssh-slow-bf,ban,KR,4766 Korea Telecom,11,162h36m21s,false,2452
+3585728,crowdsec,Ip:167.94.138.206,crowdsecurity/http-bad-user-agent,ban,US,398324 CENSYS-ARIN-01,2,162h31m6s,false,2448
+3585727,crowdsec,Ip:60.214.128.238,crowdsecurity/ssh-bf,ban,CN,4837 CHINA UNICOM China169 Backbone,6,162h20m34s,false,2447
+3585710,crowdsec,Ip:170.64.134.120,crowdsecurity/http-bad-user-agent,ban,AU,14061 DIGITALOCEAN-ASN,2,161h52m46s,false,2430
+3585709,crowdsec,Ip:167.94.138.47,crowdsecurity/http-bad-user-agent,ban,US,398324 CENSYS-ARIN-01,2,161h38m27s,false,2429
+3570708,crowdsec,Ip:154.73.25.69,crowdsecurity/ssh-slow-bf,ban,SO,327764 SomaliREN,34,159h2m20s,false,2427
+3555707,crowdsec,Ip:184.151.190.244,crowdsecurity/ssh-slow-bf,ban,CA,577 BACOM,11,159h0m47s,false,2425
+3555703,crowdsec,Ip:31.58.87.34,crowdsecurity/ssh-slow-bf,ban,AE,56971 Cgi Global Limited,31,158h59m10s,false,2421
+3555700,crowdsec,Ip:104.168.35.231,crowdsecurity/ssh-slow-bf,ban,US,36352 AS-COLOCROSSING,30,158h57m44s,false,2418
+3555699,crowdsec,Ip:94.74.164.120,crowdsecurity/thinkphp-cve-2018-20062,ban,BZ,214196 Vladylsav Naumets,1,158h26m53s,false,2417
+3555694,crowdsec,Ip:95.85.47.10,crowdsecurity/ssh-slow-bf,ban,NL,14061 DIGITALOCEAN-ASN,23,157h42m51s,false,2412
+3555693,crowdsec,Ip:189.178.74.92,crowdsecurity/ssh-slow-bf,ban,MX,8151 UNINET,34,157h26m31s,false,2411
+3555692,crowdsec,Ip:103.103.245.61,crowdsecurity/ssh-slow-bf,ban,HK,40065 CNSERVERS,32,157h20m0s,false,2410
+3555691,crowdsec,Ip:70.66.80.116,crowdsecurity/ssh-slow-bf,ban,CA,6327 SHAW,29,157h15m57s,false,2409
+3540690,crowdsec,Ip:152.32.251.41,crowdsecurity/ssh-slow-bf,ban,HK,135377 UCLOUD INFORMATION TECHNOLOGY HK LIMITED,37,155h40m59s,false,2407
+3525689,crowdsec,Ip:101.36.119.50,crowdsecurity/ssh-slow-bf,ban,HK,62610 ZEN-DPS,43,154h33m29s,false,2405
+3525688,crowdsec,Ip:96.78.175.45,crowdsecurity/ssh-slow-bf,ban,US,7922 COMCAST-7922,43,154h32m23s,false,2404
+3525687,crowdsec,Ip:36.64.68.99,crowdsecurity/ssh-slow-bf,ban,ID,7713 PT Telekomunikasi Indonesia,38,153h37m31s,false,2403
+3525686,crowdsec,Ip:107.172.252.231,crowdsecurity/ssh-slow-bf,ban,US,36352 AS-COLOCROSSING,28,153h37m20s,false,2402
+3525685,crowdsec,Ip:209.38.31.103,crowdsecurity/http-backdoors-attempts,ban,AU,14061 DIGITALOCEAN-ASN,2,153h36m0s,false,2401
+3510683,crowdsec,Ip:118.182.166.128,crowdsecurity/ssh-slow-bf,ban,CN,4134 Chinanet,11,152h3m50s,false,2398
+3510661,crowdsec,Ip:181.49.50.6,crowdsecurity/ssh-slow-bf,ban,CO,14080 Telmex Colombia S.A.,26,151h52m8s,false,2376
+3510660,crowdsec,Ip:2.228.25.92,crowdsecurity/ssh-slow-bf,ban,IT,12874 Fastweb,22,151h50m26s,false,2375
+3510659,crowdsec,Ip:72.240.125.133,crowdsecurity/ssh-slow-bf,ban,US,13490 BUCKEYECABLEVISION,25,151h47m56s,false,2374
+3510655,crowdsec,Ip:80.59.234.224,crowdsecurity/ssh-slow-bf,ban,ES,3352 Telefonica De Espana S.a.u.,26,151h23m59s,false,2370
+3495654,crowdsec,Ip:103.100.208.88,crowdsecurity/ssh-slow-bf,ban,HK,142403 YISU CLOUD LTD,25,150h45m18s,false,2368
+3495653,crowdsec,Ip:167.94.138.188,crowdsecurity/http-bad-user-agent,ban,US,398324 CENSYS-ARIN-01,2,150h20m15s,false,2367
+3495652,crowdsec,Ip:185.177.72.104,crowdsecurity/http-admin-interface-probing,ban,FR,211590 Bucklog SARL,5,149h53m52s,false,2366
+3480649,crowdsec,Ip:185.213.175.190,crowdsecurity/ssh-slow-bf,ban,ES,"41608 NextGenWebs, S.L.",21,148h56m52s,false,2362
+3480648,crowdsec,Ip:103.72.147.99,crowdsecurity/ssh-slow-bf,ban,SG,135377 UCLOUD INFORMATION TECHNOLOGY HK LIMITED,38,148h50m37s,false,2361

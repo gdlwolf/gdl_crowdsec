@@ -1,0 +1,20 @@
+id,scope,value,reason,country,as,decisions,created_at
+2468,Ip,176.65.148.92,crowdsecurity/http-open-proxy,NL,51396 Pfcloud UG,ban:1,2025-09-05T02:33:52Z
+2467,Ip,121.229.5.171,crowdsecurity/ssh-slow-bf,CN,4134 Chinanet,ban:1,2025-09-05T02:28:59Z
+2466,crowdsecurity/community-blocklist,,update : +15000/-0 IPs,,,ban:15000,2025-09-05T01:44:30Z
+2465,Ip,77.87.40.114,crowdsecurity/ssh-slow-bf,UA,44668 Zubko Volodymyr Viktorovych,ban:1,2025-09-05T01:18:40Z
+2464,Ip,77.87.40.114,crowdsecurity/ssh-slow-bf,UA,44668 Zubko Volodymyr Viktorovych,ban:1,2025-09-05T01:06:42Z
+2463,Ip,67.207.84.144,crowdsecurity/ssh-slow-bf,US,14061 DIGITALOCEAN-ASN,ban:1,2025-09-04T23:57:26Z
+2462,Ip,67.207.84.144,crowdsecurity/ssh-slow-bf,US,14061 DIGITALOCEAN-ASN,ban:1,2025-09-04T23:45:42Z
+2461,crowdsecurity/community-blocklist,,update : +15000/-0 IPs,,,ban:22,2025-09-04T23:44:30Z
+2460,Ip,103.176.78.28,crowdsecurity/ssh-slow-bf,ID,136052 PT Cloud Hosting Indonesia,ban:1,2025-09-04T22:19:04Z
+2459,Ip,213.222.164.230,crowdsecurity/ssh-slow-bf,HU,21334 One Hungary Ltd.,ban:1,2025-09-04T22:12:32Z
+2458,Ip,36.50.177.119,crowdsecurity/ssh-slow-bf,VN,151858 INTERDIGI JOINT STOCK COMPANY,ban:1,2025-09-04T22:08:34Z
+2457,Ip,81.192.46.45,crowdsecurity/ssh-slow-bf,MA,6713 Itissalat Al-MAGHRIB,ban:1,2025-09-04T22:04:52Z
+2456,Ip,103.154.77.2,crowdsecurity/ssh-slow-bf,ID,140481 PT Tonggak Teknologi Netikom,ban:1,2025-09-04T22:02:06Z
+2455,Ip,95.231.213.73,crowdsecurity/ssh-slow-bf,IT,3269 TIM,ban:1,2025-09-04T22:00:51Z
+2454,Ip,213.222.164.230,crowdsecurity/ssh-slow-bf,HU,21334 One Hungary Ltd.,ban:1,2025-09-04T21:57:29Z
+2453,crowdsecurity/community-blocklist,,update : +15000/-0 IPs,,,ban:16,2025-09-04T21:44:30Z
+2452,Ip,112.163.119.199,crowdsecurity/ssh-slow-bf,KR,4766 Korea Telecom,ban:1,2025-09-04T21:19:48Z
+2451,Ip,112.163.119.199,crowdsecurity/ssh-bf,KR,4766 Korea Telecom,ban:1,2025-09-04T21:19:41Z
+2450,Ip,112.163.119.199,crowdsecurity/ssh-slow-bf,KR,4766 Korea Telecom,ban:1,2025-09-04T21:18:42Z
